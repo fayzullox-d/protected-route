@@ -43,10 +43,14 @@ export default function Navbar({ currentPage, onNavigate }) {
           </button>
           <button
             type="button"
-            onClick={() => onNavigate("posts")}
-            className="rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-indigo-700"
+            onClick={() => onNavigate("login")}
+            className={`rounded-lg px-4 py-2 text-sm font-semibold shadow-sm transition ${
+              currentPage === "login"
+                ? "bg-indigo-700 text-white"
+                : "bg-indigo-600 text-white hover:bg-indigo-700"
+            }`}
           >
-            Write
+            Login
           </button>
         </nav>
       </div>

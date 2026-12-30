@@ -40,6 +40,15 @@ export default function Footer({ onNavigate }) {
                 Explore Posts
               </button>
             </li>
+            <li>
+              <button
+                type="button"
+                onClick={() => onNavigate("login")}
+                className="hover:text-indigo-600"
+              >
+                Login
+              </button>
+            </li>
           </ul>
         </div>
 

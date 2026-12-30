@@ -16,12 +16,27 @@ export const postsData = [
     image: containerImg,
     excerpt:
       "The landscape of web development is constantly evolving, and 2026 promises to bring exciting new changes that will shape how we build and interact with web applications.",
-    content: [
-      "The landscape of web development is constantly evolving, and modern frameworks continue to reshape how engineers build fast, accessible, and resilient web applications.",
-      "Performance and User Experience: Core Web Vitals, edge rendering, and streaming UI allow interfaces to feel instantaneous even on slower networks.",
-      "The Rise of AI Integration: Intelligent assistants, semantic search, and automated workflows are becoming native parts of everyday product experiences.",
-      "Web3 and Decentralization: Identity ownership, cryptographic verification, and distributed storage continue to mature in specialized ecosystems.",
-      "The future of web development is bright and full of possibilities. By staying up to date with the latest tools and architecture patterns, developers can build products that truly last.",
+    sections: [
+      {
+        heading: "Modern Frameworks and Tools",
+        text: "The rise of modern frameworks like React, Vue, and Svelte has revolutionized how developers approach building user interfaces. Clean component composition and predictable state make large codebases easier to maintain.",
+      },
+      {
+        heading: "Performance and User Experience",
+        text: "Web performance has become more critical than ever. Users expect lightning-fast load times, smooth transitions, and responsive layouts across both desktop and mobile devices.",
+      },
+      {
+        heading: "The Rise of AI Integration",
+        text: "Artificial intelligence is becoming increasingly integrated into web applications, from smart search and assistants to automated workflows that speed up everyday tasks.",
+      },
+      {
+        heading: "Web3 and Decentralization",
+        text: "Identity ownership, cryptographic verification, and distributed storage continue to evolve for specialized products that need verifiable trust.",
+      },
+      {
+        heading: "Conclusion",
+        text: "The future of web development is bright and full of possibilities. Staying current with architecture fundamentals and UX craft helps teams ship products that last.",
+      },
     ],
   },
   {
@@ -35,10 +50,19 @@ export const postsData = [
     image: container1Img,
     excerpt:
       "Practical routines, workspace ergonomics, and deep-focus habits that help teams ship meaningful work without burnout.",
-    content: [
-      "Productivity is rarely about working more hours; it is about protecting attention and removing friction from your daily environment.",
-      "Design a calm workspace with clear boundaries between deep work blocks and asynchronous communication.",
-      "Prioritize one to three high-impact outcomes each day and review progress weekly so momentum stays consistent.",
+    sections: [
+      {
+        heading: "Protect Deep Focus",
+        text: "Productivity is rarely about working more hours; it is about protecting attention and removing friction from your daily environment.",
+      },
+      {
+        heading: "Calm Workspace & Boundaries",
+        text: "Separate deep work blocks from notifications and async messages so your mind can stay in flow longer.",
+      },
+      {
+        heading: "Weekly Review",
+        text: "Pick one to three high-impact outcomes per day and review progress every week to keep steady momentum.",
+      },
     ],
   },
   {
@@ -52,10 +76,19 @@ export const postsData = [
     image: container2Img,
     excerpt:
       "Visual hierarchy, contrast, typography, and motion principles that make digital products feel effortless and trustworthy.",
-    content: [
-      "Great interface design disappears into the background and lets the content speak clearly.",
-      "Consistent spacing scales, readable line lengths, and intentional color contrast build trust from the first second.",
-      "Micro-interactions should confirm state changes quickly without delaying user intent.",
+    sections: [
+      {
+        heading: "Hierarchy First",
+        text: "Great interface design disappears into the background and lets the content speak clearly.",
+      },
+      {
+        heading: "Typography & Contrast",
+        text: "Consistent spacing scales, readable line lengths, and intentional contrast build trust from the first second.",
+      },
+      {
+        heading: "Purposeful Motion",
+        text: "Micro-interactions should confirm state changes quickly without delaying user intent.",
+      },
     ],
   },
   {
@@ -69,9 +102,15 @@ export const postsData = [
     image: containerImg,
     excerpt:
       "Component boundaries, state management, and clean API contracts for growing frontend and full-stack codebases.",
-    content: [
-      "Scalability starts with clear domain boundaries and predictable data flow.",
-      "Keep shared UI primitives decoupled from business logic so teams can iterate safely in parallel.",
+    sections: [
+      {
+        heading: "Clear Domain Boundaries",
+        text: "Scalability starts with clear domain boundaries, typed or documented API contracts, and predictable data flow.",
+      },
+      {
+        heading: "Decoupled UI Primitives",
+        text: "Keep shared UI components decoupled from business logic so teams can iterate safely in parallel.",
+      },
     ],
   },
   {
@@ -85,9 +124,15 @@ export const postsData = [
     image: container1Img,
     excerpt:
       "Documentation-first rituals, clear ownership, and healthy async collaboration across time zones.",
-    content: [
-      "Remote teams thrive when decisions are written down clearly and context is easy to find.",
-      "Replace unnecessary status meetings with concise updates and focused design reviews.",
+    sections: [
+      {
+        heading: "Documentation First",
+        text: "Remote teams thrive when decisions are written down clearly and context is easy to find.",
+      },
+      {
+        heading: "Async Rituals",
+        text: "Replace unnecessary status meetings with concise written updates and focused reviews.",
+      },
     ],
   },
   {
@@ -101,9 +146,15 @@ export const postsData = [
     image: container2Img,
     excerpt:
       "How to pair neutral surfaces with vibrant accents to guide attention across editorial layouts.",
-    content: [
-      "Use neutral surfaces for 80–90% of the viewport so photography and illustrations remain vibrant.",
-      "Reserve high-saturation accents for primary actions, active tabs, and category badges.",
+    sections: [
+      {
+        heading: "Neutral Canvas",
+        text: "Use neutral surfaces for 80–90% of the viewport so photography and illustrations stay crisp.",
+      },
+      {
+        heading: "Intentional Accents",
+        text: "Reserve high-saturation accents for primary actions, active tabs, and category badges.",
+      },
     ],
   },
 ];

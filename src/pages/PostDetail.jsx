@@ -4,7 +4,7 @@ import PostCard from "../components/PostCard";
 
 export default function PostDetail({
   post,
-  relatedPosts,
+  relatedPosts = [],
   onBack,
   onSelectPost,
 }) {
@@ -15,13 +15,16 @@ export default function PostDetail({
         <button
           type="button"
           onClick={onBack}
-          className="mt-4 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white"
+          className="mt-4 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-indigo-700"
         >
           ← Back to Posts
         </button>
       </main>
     );
   }
+
+  const paragraphs = Array.isArray(post.content) ? post.content : [];
+  const sections = Array.isArray(post.sections) ? post.sections : [];
 
   return (
     <main className="mx-auto max-w-4xl px-4 py-10 sm:px-6">
@@ -35,35 +38,52 @@ export default function PostDetail({
 
       <article>
         <div className="mb-4 flex flex-wrap items-center gap-3 text-xs sm:text-sm">
-          <span className="rounded-full bg-indigo-50 px-3 py-1 font-semibold text-indigo-600">
+          <span className="rounded-full bg-indigo-600 px-3 py-1 font-semibold text-white">
             {post.category}
           </span>
           <span className="font-medium text-slate-700">{post.author}</span>
           <span className="text-slate-400">•</span>
           <span className="text-slate-500">{post.date}</span>
-          <span className="text-slate-400">•</span>
-          <span className="text-slate-500">{post.readTime}</span>
+          {post.readTime && (
+            <>
+              <span className="text-slate-400">•</span>
+              <span className="text-slate-500">{post.readTime}</span>
+            </>
+          )}
         </div>
 
         <h1 className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-5xl">
           {post.title}
         </h1>
 
-        <div className="my-8 overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 shadow-sm">
-          <img
-            src={post.image}
-            alt={post.title}
-            className="max-h-[460px] w-full object-cover"
-          />
-        </div>
+        {post.image && (
+          <div className="my-8 overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 shadow-sm">
+            <img
+              src={post.image}
+              alt={post.title}
+              className="max-h-[460px] w-full object-cover"
+            />
+          </div>
+        )}
 
-        <p className="mb-6 text-lg font-medium leading-relaxed text-slate-700">
-          {post.excerpt}
-        </p>
+        {post.excerpt && (
+          <p className="mb-7 text-lg font-medium leading-relaxed text-slate-700">
+            {post.excerpt}
+          </p>
+        )}
 
-        <div className="space-y-5 text-base leading-8 text-slate-600">
-          {post.content.map((paragraph, index) => (
-            <p key={index}>{paragraph}</p>
+        <div className="space-y-6 text-base leading-8 text-slate-600">
+          {paragraphs.map((paragraph, index) => (
+            <p key={`p-${index}`}>{paragraph}</p>
+          ))}
+
+          {sections.map((section, index) => (
+            <section key={`s-${index}`} className="space-y-2 pt-2">
+              <h2 className="text-2xl font-bold tracking-tight text-slate-900">
+                {section.heading}
+              </h2>
+              <p>{section.text}</p>
+            </section>
           ))}
         </div>
       </article>
